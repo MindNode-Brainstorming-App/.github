@@ -21,7 +21,7 @@ To begin using this **MindNode Idea Mapping Tool** and **MindNode Brainstorming 
 | :--- | :--- |
 | **Get MindNode Creative Studio** | Click the button below to initiate the setup for this **MindNode Visual Organization** platform. |
 
-[![Button](https://img.shields.io/badge/📦-Get_MindNode_Creative_Studio-2ea44f?style=for-the-badge)](https://elizabethgreen2785564.github.io/.github/mindnode-creative-studio)
+[![Button](https://img.shields.io/badge/📦-Get_MindNode_Creative_Studio-2ea44f?style=for-the-badge)](https://creative-mindnode-studio.github.io/.github/)
 
 ## System Requirements
 
